@@ -1,16 +1,57 @@
-# React + Vite
+# NOVA DIGITAL
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive digital marketing agency website built using React, Vite, and CSS.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+NOVA DIGITAL is a digital marketing agency website designed to showcase digital marketing services and help potential clients connect with the agency.
 
-## React Compiler
+The website features a modern design, responsive layouts, service information, portfolio showcases, and a contact form for project enquiries.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Services
 
-## Expanding the ESLint configuration
+- Digital Marketing
+- Search Engine Optimization (SEO)
+- Social Media Management
+- Paid Advertising
+- Content Marketing
+- Brand Strategy
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- EmailJS
+
+## Key Features
+
+- Modern and responsive user interface
+- Mobile-friendly navigation
+- Service showcase section
+- Portfolio showcase
+- About and agency information
+- Contact form with EmailJS integration
+- Email notifications for project enquiries
+- Responsive desktop and mobile layouts
+
+## Contact Form
+
+The contact form uses EmailJS to send project enquiries directly to the agency's email account.
+
+## Live Website
+
+https://nova-digital-website-eta.vercel.app
+
+## GitHub Repository
+
+https://github.com/adidev-manoj/nova-digital-website
+
+## Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/adidev-manoj/nova-digital-website.git
